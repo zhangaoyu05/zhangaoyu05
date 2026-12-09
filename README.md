@@ -1,11 +1,12 @@
 <div align="center">
 
 <!-- 动态打字效果标题 -->
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=Hey+%F0%9F%91%8B%2C+I'm+Zayu;Full+Stack+Developer;Always+Learning+New+Things)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=Hey+%F0%9F%91%8B%2C+I'm+Zayu;Software+Engineering+Student;Computer+Vision+and+UAVs)](https://git.io/typing-svg)
 
 <!-- 简介 -->
 <p>
-  <em>A passionate Full Stack Developer who loves building elegant solutions</em>
+  <em>Software engineering student interested in computer vision and UAV-based perception.</em><br>
+  Incoming master's student at <strong>Xidian University</strong> (2027 entry).
 </p>
 
 <!-- 社交徽章 -->
@@ -20,20 +21,24 @@
 
 ```javascript
 const zayu = {
-    role: "Full Stack Developer",
-    education: "Software Engineering @ Xi'an Polytechnic University",
+    role: "Software Engineering Student",
     code: ["Java", "Python", "JavaScript"],
-    currentlyLearning: ["Machine Learning", "Deep Learning"],
+    researchInterests: ["Computer Vision", "UAV-Based Object Detection", "Deep Learning"],
     askMeAbout: ["Web Dev", "Backend", "Frontend", "ML/DL"],
     funFact: "There are two ways to write error-free programs; only the third one works."
 };
 ```
 
-- 🎓 I'm studying **Software Engineering** at **Xi'an Polytechnic University**
-- 🔭 I'm currently working on **Personal Projects**
-- 🌱 I'm currently learning **Machine Learning & Deep Learning**
+- 🔭 I'm interested in **computer vision, UAV-based object detection, and deep learning**.
 - 💬 Ask me about **Java, Python, JavaScript, Vue, Spring**
 - 📫 How to reach me: **[aoyuzhang05@163.com](mailto:aoyuzhang05@163.com)**
+
+---
+
+## 🎓 Education
+
+- **2023–2027** · **Xi'an Polytechnic University** — Software Engineering (undergraduate; in progress)
+- **2027–2030** · **Xidian University** — Low-Altitude Technology and Engineering (research-track master's; planned)
 
 ---
 
